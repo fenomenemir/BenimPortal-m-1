@@ -1,0 +1,6 @@
+{
+  "name": "MyPortal",
+  "description": "Unified enterprise IT operations dashboard and management portal with four key operational modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
